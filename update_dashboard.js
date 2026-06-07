@@ -1148,7 +1148,7 @@ ${(ladderMap['5+'] || []).length > 0 || (ladderMap['4'] || []).length > 0 || (la
       <tbody>
         ${(sectorRankings.industry || []).slice(0,30).map((c, idx) => `<tr>
           <td>${idx+1}</td>
-          <td class="b">${c.name || c.板块名称 || '-'}</td>
+          <td class="b">${c.name || c['名称'] || c.板块名称 || '-'}</td>
           <td class="${pctClass(c.chg5Days || c['5日%'] || 0)} b">${pct(c.chg5Days || c['5日%'] || 0)}%</td>
           <td class="${pctClass(c.chg10Days || c['10日%'] || 0)}">${pct(c.chg10Days || c['10日%'] || 0)}%</td>
           <td class="${pctClass(c.chg20Days || c['20日%'] || 0)}">${pct(c.chg20Days || c['20日%'] || 0)}%</td>
