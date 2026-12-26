@@ -6,7 +6,7 @@
 <title>A股晨间复盘看板</title>
 <meta name="description" content="每个 A股交易日早上更新：上个交易日复盘、板块与后排个股观察、胜率记账。">
 <style>
-:root{--bg:#0f141b;--card:#171f29;--card2:#1d2734;--line:#2a3646;--text:#e8eef5;--muted:#93a3b5;--up:#f04b4b;--down:#2fbf71;--accent:#f5b84c;--focus:#f04b4b;--avoid:#2fbf71}
+:root{color-scheme:light;--bg:#eef1f6;--card:#ffffff;--card2:#f4f6fa;--line:#d8dfea;--text:#14202f;--muted:#5d6b80;--up:#d92d20;--down:#079455;--up-bg:rgba(217,45,32,0.08);--down-bg:rgba(7,148,85,0.09);--accent:#b7791f;--on-accent:#ffffff;--focus:#d92d20;--avoid:#079455}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.55}
 .wrap{max-width:1080px;margin:0 auto;padding:20px 14px 48px}
@@ -16,8 +16,8 @@ h1{font-size:24px;margin:0}
 select{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
 .stance{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.badge{display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;background:#3a2a12;color:var(--accent);border:1px solid #6b4d1a}
-.badge.sample{background:#26303d;color:var(--muted);border-color:var(--line);font-weight:400}
+.badge{display:inline-block;padding:3px 12px;border-radius:999px;font-weight:700;background:var(--accent);color:var(--on-accent);border:1px solid var(--accent)}
+.badge.sample{background:var(--card2);color:var(--muted);border-color:var(--line);font-weight:400}
 .headline{font-size:17px;font-weight:600;flex:1;min-width:240px}
 .pos{color:var(--accent);font-weight:700;white-space:nowrap}
 h2{font-size:17px;margin:0 0 12px}
@@ -32,12 +32,12 @@ table{border-collapse:collapse;width:100%;min-width:640px}
 th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top;font-size:14px}
 th{color:var(--muted);font-weight:600;white-space:nowrap}
 .tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;border:1px solid var(--line);white-space:nowrap}
-.tag.focus{color:var(--focus);border-color:#5c2626}
-.tag.avoid{color:var(--avoid);border-color:#1f4d35}
+.tag.focus{color:var(--focus);border-color:rgba(217,45,32,0.35);background:var(--up-bg)}
+.tag.avoid{color:var(--avoid);border-color:rgba(7,148,85,0.35);background:var(--down-bg)}
 .anchor{color:var(--muted);font-size:13px;margin:-4px 0 10px}
 ul.check{margin:0;padding-left:20px}
 ul.check li{margin:6px 0}
-a{color:#6cb2f5;text-decoration:none}
+a{color:#175cd3;text-decoration:none}
 a:hover{text-decoration:underline}
 .foot{color:var(--muted);font-size:13px;text-align:center;margin-top:22px;line-height:1.8}
 .err{color:var(--up)}
