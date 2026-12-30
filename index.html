@@ -11,7 +11,7 @@ h1{font-size:19px}h2{font-size:15px;margin-bottom:6px}
 .sub{color:#667085;font-size:11.5px}
 .top{border-left:6px solid #d92d20}
 .status{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-.pill{border:1px solid #dbe2ec;border-radius:999px;padding:3px 10px;font-size:12px;background:#f8fafc}
+.pill{border:1px solid #dbe2ec;border-radius:999px;padding:3px 10px;font-size:12px;background:#f8fafc;cursor:pointer;text-decoration:none;color:inherit;display:inline-block}
 .done{background:#e6f4ea;border-color:#a6d8b8}.todo{background:#fff4e0;border-color:#f2c879}
 .kpis{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .kpi{flex:1;min-width:130px;background:#f2f7ff;border:1px solid #c7dbfc;border-radius:10px;padding:8px}
@@ -37,11 +37,11 @@ a{color:#175cd3;text-decoration:none}.dot{font-size:16px}
 <h1 style="text-align:center;font-size:24px;background:linear-gradient(90deg,#d92d20,#b7791f,#175cd3,#7a5af8);-webkit-background-clip:text;background-clip:text;color:transparent">八戒·股票·人工智能自动化执行中心</h1><div class="sub" style="text-align:center">2026-12-30 周三 · 交易日已核（深交所日历）</div>
 <div class="sub">最后更新：2026-12-30 13:55 盘中版（手动首推，未收盘）· 16:00 按收盘数据重扫更新为当日终版 · 历史日期页保留不覆盖</div>
 <div class="status">
-<span class="pill done">🌅 晨间复盘 09:00 · 已出</span>
-<span class="pill done">🎯 值得买参考 08:50/12:50 · 已出</span>
-<span class="pill done">📡 盘中简报 · 已出</span>
-<span class="pill todo">📋 模拟报告 15:10 · 未出（未收盘）</span>
-<span class="pill done">🧠 专家看板 · 已出（13:55盘中版）</span>
+<a class="pill done" href="#experts">🌅 晨间复盘 09:00 · 已出 ›</a>
+<a class="pill done" href="#candidates">🎯 值得买参考 08:50/12:50 · 已出 ›</a>
+<a class="pill done" href="#experts">📡 盘中简报 · 已出 ›</a>
+<a class="pill todo" href="#ledger">📋 模拟报告 15:10 · 未出（未收盘） ›</a>
+<a class="pill done" href="#candidates">🧠 专家看板 · 已出（13:55盘中版） ›</a>
 </div>
 <div class="red" style="border-radius:10px;padding:8px"><b>村长定调：弱势退潮日，无强板块，5板块19只全部只作低吸观察，仓位上限三成。</b>优选顺序：锂电 &gt; 机器人 &gt; 汽车零部件 &gt; 网安（降权）&gt; 算力（满仓观察）。<b>⚠ 大盘连续7日在五日线下、黄线在下白线在上（午间803涨/4678跌），高度注意，只低吸不追高。</b>午间指数：上证3557.79/-0.13%、深成10232.34/-0.83%、创业板2177.28/-1.01%、科创50 1206.12/-0.86%、北证50 757.68/-1.61%，半日成交7655亿。</div>
 </div>
@@ -95,7 +95,7 @@ a{color:#175cd3;text-decoration:none}.dot{font-size:16px}
 <div class="red" style="border-radius:10px;padding:8px;margin-top:8px"><b>红队回避清单：</b>稀土38分已满降级、金融科技跌破五日线弱势、数字版权/核电分低；安全关剔除中孚信息/数字认证/任子行/奇安信/太极股份/精锻科技；低点涨幅≥100%剔除天融信/格尔软件/电科网安/绿盟科技/光洋股份；周涨&gt;35%不选启明星辰/秦川机床。网安第4只凑数只能放水，宁缺毋滥。</div>
 </div>
 
-<div class="card">
+<div class="card" id="patterns">
 <h2>📐 图形战法图鉴 <span class="sub">每形态5只全列（午间扫描口径，16:00按收盘重扫）· 括号为10日涨幅 · 技术专家：图形只定买点与失效，不预测；高位形态票多已进卖出区，只看不追</span></h2>
 <div class="pat">
 <div class="pcard"><b>N字形</b><br>粤宏远Ａ <span class="up">+76.4%</span><br>英方软件 <span class="up">+57.2%</span><br>峨眉山Ａ <span class="up">+53.9%</span><br>太极股份 <span class="up">+52.5%</span><br>秦川机床 <span class="up">+51.2%</span></div>
@@ -108,10 +108,10 @@ a{color:#175cd3;text-decoration:none}.dot{font-size:16px}
 <div class="pcard red"><b>M头（避开）</b><br>皓元医药 <span class="up">+10.9%</span><br>海能达 <span class="up">+8.7%</span><br>统联精密 <span class="up">+8.2%</span><br>利尔化学 <span class="up">+7.7%</span><br>多利科技 <span class="up">+6.9%</span></div>
 </div></div>
 
-<div class="card">
-<h2>🗂️ 历史归档 <span class="sub">日期 × 报告类型 · ●已出 ○未出/无记录 · 点圆点跳到本页对应区（原型）</span></h2>
+<div class="card" id="archive">
+<h2>🗂️ 历史归档 <span class="sub">日期 × 报告类型 · ●已出 ○未出/无记录 · 点圆点跳到本页对应区 · 旧日无独立页面，圆点仅示状态</span></h2>
 <table><tr><th>日期</th><th>晨间复盘</th><th>值得买参考</th><th>盘中简报</th><th>模拟报告</th><th>专家看板</th></tr>
-<tr><td><b><a href="board/2026-12-30.html">2026-12-30 周三</a></b></td><td><a class="dot" href="#experts">●</a></td><td><a class="dot" href="#candidates">●</a></td><td>●</td><td>○ 15:10</td><td><a class="dot" href="#experts">●</a> 13:55盘中版</td></tr>
+<tr><td><b><a href="board/2026-12-30.html">2026-12-30 周三</a></b></td><td><a class="dot" href="#experts">●</a></td><td><a class="dot" href="#candidates">●</a></td><td><a class="dot" href="#experts">●</a></td><td><a class="dot" href="#ledger">○</a> 15:10</td><td><a class="dot" href="#candidates">●</a> 13:55盘中版</td></tr>
 <tr><td>2026-12-29 周二</td><td>●</td><td>●</td><td>●</td><td>●</td><td>● 复盘版</td></tr>
 <tr><td>2026-12-28 周一</td><td>○</td><td>●</td><td>●</td><td>● 第1天</td><td>○</td></tr>
 </table>
@@ -119,7 +119,7 @@ a{color:#175cd3;text-decoration:none}.dot{font-size:16px}
 </div>
 
 
-<div class="card">
+<div class="card" id="ledger">
 <h2>📈 连续性台账 <span class="sub">超越点：净值连成线、候选有后续、板块分数连着看、专家评分累着记</span></h2>
 <h3>五种方法净值曲线（12-28起始 → 12-30今日，样本仅3天，中间日待积累，不排名次）</h3>
 <svg viewBox="0 0 640 190" style="width:100%;max-width:760px;background:#fbfcfe;border:1px solid #dbe2ec;border-radius:10px" role="img" aria-label="五方法净值曲线">
@@ -171,7 +171,7 @@ a{color:#175cd3;text-decoration:none}.dot{font-size:16px}
 <div class="sub">评分维度：准确性40/证据25/清晰15/独立价值10/风险10；至少评5次再谈淘汰，编造数据或漏重大风险直接红牌。</div>
 </div>
 
-<div class="card">
+<div class="card" id="methods">
 <h2>🏁 五种方法净值 <span class="sub">A真实模拟盘，其余影子组合 · 三天样本太短不排名次</span></h2>
 <div class="cards">
 <div class="mcard blue"><b>A 高换手动量</b> 真实<br><b>201,475</b> <span class="up">+0.74%</span><br>卖绿盟/秦川，买智微/华宏</div>
