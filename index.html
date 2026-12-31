@@ -679,6 +679,7 @@ body{padding:10px}
 
 <div class="card top home-view" id="close-summary">
 <h1 class="neon">八戒·股票·人工智能自动化执行中心</h1>
+<a class="manual-btn" href="#site-manual">📖 网站使用说明 ›</a>
 <div class="sub">最后更新：2026-12-31 收盘重打分 · 强势候选5板块/选股/红队回避/概念排名为12-31收盘数据 · 数据源：同花顺主源、东财dataapi板块资金、新浪全量广度、腾讯/新浪K线 · 黄白线未取到如实标注</div>
 <div class="status">
 <a class="pill risk" href="#risk-gate">🚦 风险总闸 <b>黄灯</b> · 仓位上限<b>五成</b> ›</a>
@@ -1019,6 +1020,204 @@ body{padding:10px}
 <h2 style="font-size:17px;margin:10px 0">📡 盘中触发提醒 <span class="sub">按时间顺序逐条记录 · 触发买点/卖点就更新 · 2026-12-31触发记录（现价为触发时价）· 最新在最下面</span></h2>
 <div class="detail-scroll"><table id="intraday-trigger-table" style="width:100%;table-layout:fixed;border-collapse:collapse;background:#fff;font-size:12.5px"><colgroup><col style="width:6%"><col style="width:9%"><col style="width:16%"><col style="width:11%"><col style="width:9%"><col style="width:9%"><col style="width:20%"><col style="width:20%"></colgroup><thead><tr><th style="background:#1E3A8A;color:#fff;padding:8px 6px;text-align:left">序号</th><th id="intraday-time-th" data-dir="asc" onclick="sortIntradayTime(this)" title="点击切换时间升序/降序" style="background:#1E3A8A;color:#fff;padding:8px 6px;text-align:left;cursor:pointer">时间 <span class="arr">↑</span></th><th style="background:#1E3A8A;color:#fff;padding:8px 6px;text-align:left">股票</th><th style="background:#1E3A8A;color:#fff;padding:8px 6px;text-align:left">触发类型</th><th style="background:#1E3A8A;color:#fff;padding:8px 6px;text-align:left">触发价</th><th style="background:#1E3A8A;color:#fff;padding:8px 6px;text-align:left">现价</th><th style="background:#1E3A8A;color:#fff;padding:8px 6px;text-align:left">形态/理由</th><th style="background:#1E3A8A;color:#fff;padding:8px 6px;text-align:left">处理</th></tr></thead><tbody><tr data-time="10:10"><td>1</td><td>10:10</td><td style='font-weight:800'>宇信科技 300674</td><td style='color:#16A34A;font-weight:800'>卖点</td><td>22.83</td><td>23.87</td><td style='text-align:left;white-space:normal'>浮盈超+8%止盈线</td><td style='text-align:left;white-space:normal'>已卖900股@23.87止盈</td></tr><tr data-time="10:19"><td>2</td><td>10:19</td><td style='font-weight:800'>龙蟠科技 603906</td><td style='color:#C81E1E;font-weight:800'>买点</td><td>17.05</td><td>17.41</td><td style='text-align:left;white-space:normal'>平台突破站稳，量能88.8%</td><td style='text-align:left;white-space:normal'>优先盯回踩17.05，不追高</td></tr><tr data-time="10:37"><td>3</td><td>10:37</td><td style='font-weight:800'>南凌科技 300921</td><td style='color:#C81E1E;font-weight:800'>买点</td><td>18.19</td><td>18.31</td><td style='text-align:left;white-space:normal'>平台突破站稳，量能91.7%</td><td style='text-align:left;white-space:normal'>等回踩18.19确认，不追急拉</td></tr><tr data-time="12:48"><td>4</td><td>12:48</td><td style='font-weight:800'>华宏科技 002645</td><td style='color:#16A34A;font-weight:800'>卖点预警</td><td>14.45</td><td>14.57</td><td style='text-align:left;white-space:normal'>接近-5%止损线（浮亏-4.24%）</td><td style='text-align:left;white-space:normal'>盘中未触发，跌破14.45止损</td></tr><tr data-time="15:00" class="latest-trigger" style="background:#FFF3D6;outline:2px solid #F59E0B;outline-offset:-2px"><td style='font-weight:900;color:#B45309'>5</td><td style='font-weight:900;color:#B45309'>15:00收盘 <span style="background:#F59E0B;color:#fff;border-radius:999px;padding:1px 6px;font-size:11px;font-weight:900">最新</span></td><td style='font-weight:900'>华宏科技 002645</td><td style='color:#16A34A;font-weight:900'>卖点触发（收盘确认）</td><td>14.45</td><td>14.43</td><td style='text-align:left;white-space:normal'>收盘14.43跌破-5%止损线14.45（浮亏-5.16%）</td><td style='text-align:left;white-space:normal'>下一交易日09:40优先止损</td></tr></tbody></table></div>
 <div class="ph-note">口径：每次触发按时间顺序逐条追加，序号从早到晚，最新一条在最下面并高亮“最新”；点表头“时间”可切换升序/降序。买点=图形触发站稳/回踩触发价；卖点=止盈+8%/止损-5%/跌破失效价。盘中只要触发就更新本页，聊天提醒按每日上限；15:00行为12-31收盘确认补记。龙蟠科技12-31收17.26、南凌科技收18.82，均守在触发价上方。实盘只出信号，八戒确认后自己下单；模拟盘按规则自动处理。</div>
+</section>
+
+<style>/* manual-button-20270101 八戒:悠然天下"这个位置做个按钮 写上 网站使用说明 点击进去就是你这个说明看板"——首页顶部卡右上角液态玻璃按钮,点击进站内说明看板详情页(#site-manual),与网站正文同宽,带返回首页。勿删按钮/说明页。 */
+#close-summary{position:relative}
+#close-summary>.sub{padding-right:176px}
+#close-summary h1.neon{padding-right:176px}
+.manual-btn{position:absolute;top:12px;right:14px;z-index:6;display:inline-flex;align-items:center;gap:4px;padding:9px 18px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:900;letter-spacing:.5px;color:#1E3A8A;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(147,197,253,.72) 55%,rgba(96,165,250,.78));border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 2px 3px #fff,inset 0 -5px 10px rgba(37,99,235,.28),0 5px 14px rgba(37,99,235,.35);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);transition:transform .15s,filter .15s}
+.manual-btn:hover{filter:brightness(1.06);transform:translateY(-1px);color:#1E3A8A}
+@media(max-width:760px){#close-summary>.sub{padding-right:0}.manual-btn{position:static;display:flex;width:max-content;margin:7px 0 2px auto;font-size:14px;padding:8px 15px}}
+#site-manual{background:linear-gradient(180deg,#DBEAFE 0,#E0E7FF 34%,#FEF3C7 72%,#DCFCE7 100%);padding:14px}
+#site-manual .m-title{margin:4px 0 8px;text-align:center;font-size:clamp(24px,4.6vw,40px);line-height:1.2;letter-spacing:.02em;background:linear-gradient(90deg,#1D4ED8,#7C3AED 38%,#DB2777 68%,#D97706);-webkit-background-clip:text;background-clip:text;color:transparent}
+#site-manual .m-conclusion{background:linear-gradient(90deg,#1E40AF,#6D28D9);color:#fff;border-radius:14px;padding:11px 14px;text-align:center;box-shadow:0 4px 14px rgba(30,64,175,.28)}
+#site-manual .m-conclusion b{display:block;font-size:clamp(17px,3vw,23px);letter-spacing:.03em}
+#site-manual .m-conclusion span{display:block;margin-top:4px;font-size:13.5px;color:#DBEAFE}
+#site-manual .m-nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:12px 0}
+#site-manual .m-nav a{min-height:36px;display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.72);border:1px solid #93C5FD;color:#1E40AF;font-weight:700;font-size:13.5px;text-decoration:none}
+#site-manual .m-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+#site-manual .m-card{border-radius:16px;padding:13px 15px 12px;border:1.5px solid rgba(255,255,255,.85);box-shadow:0 3px 10px rgba(30,41,59,.10);scroll-margin-top:10px;overflow:hidden}
+#site-manual .m-blue{background:#DBEAFE}#site-manual .m-green{background:#DCFCE7}#site-manual .m-yellow{background:#FEF9C3}#site-manual .m-red{background:#FEE2E2}#site-manual .m-purple{background:#EDE9FE}#site-manual .m-teal{background:#CCFBF1}#site-manual .m-pink{background:#FCE7F3}#site-manual .m-amber{background:#FFEDD5}
+#site-manual .m-card h2{margin:0 0 8px;font-size:19px;color:#1E3A8A;display:flex;align-items:center;gap:8px}
+#site-manual .m-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;flex:none;border-radius:50%;background:linear-gradient(135deg,#2563EB,#7C3AED);color:#fff;font-size:16px;font-weight:800}
+#site-manual .m-card p,#site-manual .m-card li{font-size:14.5px;line-height:1.55}
+#site-manual .m-card ul{margin:0;padding-left:19px}
+#site-manual .m-card li{margin:3px 0}
+#site-manual table{width:100%;min-width:0;border-collapse:collapse;font-size:14px}
+#site-manual th{background:#1E40AF;color:#fff;padding:6px 8px;text-align:left;font-size:13.5px;border:0;position:static}
+#site-manual td{padding:6px 8px;border:0;border-bottom:1px solid rgba(30,64,175,.16);vertical-align:top;line-height:1.45;text-align:left}
+#site-manual tr:last-child td{border-bottom:none}
+#site-manual td:first-child{font-weight:700;white-space:nowrap}
+#site-manual .m-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+#site-manual .m-chip{padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid #A78BFA;font-weight:700;font-size:13.5px}
+#site-manual .m-chip.m-hot{background:#F59E0B;color:#fff;border-color:#D97706}
+#site-manual .m-chip.m-avoid{background:#FECACA;border-color:#F87171;color:#991B1B}
+#site-manual .m-hl{background:rgba(255,255,255,.65);border-radius:10px;padding:8px 11px;margin-top:8px;font-size:14.5px;line-height:1.55}
+#site-manual .m-redname{color:#DC2626;font-weight:800}#site-manual .m-bluename{color:#2563EB;font-weight:800}
+#site-manual .m-bj{color:#7C3AED;font-weight:900}
+#site-manual .m-newtag{display:inline-block;background:#F59E0B;color:#fff;font-weight:800;border-radius:6px;padding:1px 7px;font-size:13px}
+#site-manual .m-warn{color:#D97706;font-weight:900;font-size:17px}
+#site-manual .m-demo{display:flex;flex-wrap:wrap;gap:26px 14px;padding:34px 4px 6px}
+#site-manual .m-tip{position:relative;display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.8);border:1.5px solid #93C5FD;font-weight:800;font-size:15px;cursor:pointer;outline:none}
+#site-manual .m-tip::after{content:attr(data-tip);position:absolute;left:50%;bottom:calc(100% + 10px);transform:translateX(-50%) translateY(4px);width:max-content;max-width:min(300px,78vw);white-space:normal;text-align:center;padding:13px 22px;border-radius:999px;font-size:18px;font-weight:800;line-height:1.4;color:#fff;background:linear-gradient(180deg,rgba(191,219,254,.55),rgba(59,130,246,.55) 55%,rgba(37,99,235,.6));border:1.5px solid rgba(255,255,255,.9);box-shadow:inset 0 3px 5px rgba(255,255,255,.9),inset 0 -6px 12px rgba(29,78,216,.35),0 10px 24px rgba(37,99,235,.45);backdrop-filter:blur(8px) saturate(1.6);-webkit-backdrop-filter:blur(8px) saturate(1.6);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,transform .18s,visibility .18s;z-index:5}
+#site-manual .m-tip:hover::after,#site-manual .m-tip:focus::after{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+#site-manual .m-bottom{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:12px;margin-top:12px}
+#site-manual .m-flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:800;font-size:14.5px;line-height:1.5}
+#site-manual .m-flow .m-step{background:rgba(255,255,255,.75);border:1.5px solid #F87171;border-radius:999px;padding:5px 12px}
+#site-manual .m-flow .m-arr{color:#DC2626}
+#site-manual .m-usage{margin-top:12px;background:linear-gradient(90deg,#065F46,#1D4ED8);color:#fff;border-radius:14px;padding:12px 15px;text-align:center;font-size:15.5px;line-height:1.6}
+#site-manual .m-usage b{color:#FDE68A}
+@media(max-width:760px){#site-manual .m-grid,#site-manual .m-bottom{grid-template-columns:1fr}#site-manual td:first-child{white-space:normal}#site-manual .m-demo{gap:30px 10px}}
+</style>
+<section class="detail-sec manual-detail" id="site-manual">
+<button class="back-btn" onclick="location.hash='';window.scrollTo(0,0)">← 返回首页</button>
+
+  <h1 class="m-title">八戒·股票·人工智能自动化执行中心</h1>
+  <div class="m-conclusion">
+    <b>牌牌点进去 · 股票名点K线 · 表头点排序 · 小牌牌停住看说明</b>
+    <span>先看最上面四颗牌定仓位，再点板块 / 战法牌找票，最后点股票名看四联 K 线确认。</span>
+  </div>
+  <nav class="m-nav" aria-label="说明书目录">
+    <a href="javascript:void(0)" onclick="document.getElementById('manual-s1').scrollIntoView({behavior:'smooth',block:'start'});return false">① 首页四颗牌</a><a href="javascript:void(0)" onclick="document.getElementById('manual-s2').scrollIntoView({behavior:'smooth',block:'start'});return false">② 强势候选</a><a href="javascript:void(0)" onclick="document.getElementById('manual-s3').scrollIntoView({behavior:'smooth',block:'start'});return false">③ 图形战法</a><a href="javascript:void(0)" onclick="document.getElementById('manual-s4').scrollIntoView({behavior:'smooth',block:'start'});return false">④ 连续性台账</a>
+    <a href="javascript:void(0)" onclick="document.getElementById('manual-s5').scrollIntoView({behavior:'smooth',block:'start'});return false">⑤ 详情页</a><a href="javascript:void(0)" onclick="document.getElementById('manual-s6').scrollIntoView({behavior:'smooth',block:'start'});return false">⑥ 颜色标志</a><a href="javascript:void(0)" onclick="document.getElementById('manual-s7').scrollIntoView({behavior:'smooth',block:'start'});return false">⑦ 表格排序</a><a href="javascript:void(0)" onclick="document.getElementById('manual-s8').scrollIntoView({behavior:'smooth',block:'start'});return false">⑧ 悬停说明</a>
+    <a href="javascript:void(0)" onclick="document.getElementById('manual-time').scrollIntoView({behavior:'smooth',block:'start'});return false">每天更新</a><a href="javascript:void(0)" onclick="document.getElementById('manual-redline').scrollIntoView({behavior:'smooth',block:'start'});return false">红线流程</a>
+  </nav>
+
+  <div class="m-grid">
+    <section class="m-card m-blue" id="manual-s1">
+      <h2><span class="m-num">1</span>首页从上到下怎么看</h2>
+      <table>
+        <tr><th>位置</th><th>点它干什么</th></tr>
+        <tr><td>🚦 风险总闸</td><td>看今天仓位上限和依据。黄灯五成、弱势只低吸，<b>先看它再买</b>。</td></tr>
+        <tr><td>🌇 收盘总结 16:00</td><td>跳到收盘总结：大盘五日线、黄白线、村长定调。</td></tr>
+        <tr><td>🎯 购买参考 9:00</td><td>看当天扫描后建议可买的票、建议买入价、失效价、仓位建议。</td></tr>
+        <tr><td>📡 盘中触发提醒</td><td>看盘中触发买 / 卖点的记录，按时间排，最新在最下面。</td></tr>
+        <tr><td>村长定调</td><td>一句话结论：转强还是弱势、主线在哪、什么不能追。</td></tr>
+      </table>
+    </section>
+
+    <section class="m-card m-green" id="manual-s2">
+      <h2><span class="m-num">2</span>强势候选 5 块板块牌</h2>
+      <ul>
+        <li>牌面就是板块分析：大分数、强 / 中、已持有几只、主攻 / 嫌疑等资金四象限、五日线上下、六项分项分。</li>
+        <li><b>点牌</b>只看这个板块的选股详情，不用满页找。</li>
+        <li>每板块一般 3 只沪深 + 1 只北证；没有合格北证就不凑数。</li>
+        <li>北证票不写“北证”二字，<span class="m-bj">920 开头代码紫色加粗</span>就是北证。</li>
+        <li>板块牌下面红队回避清单：别碰的方向先避开。</li>
+      </ul>
+    </section>
+
+    <section class="m-card m-purple" id="manual-s3">
+      <h2><span class="m-num">3</span>图形战法 12 块牌</h2>
+      <div class="m-chips">
+        <span class="m-chip m-hot">共振优先</span><span class="m-chip">N字形</span><span class="m-chip">老鸭头</span><span class="m-chip">龙回头</span>
+        <span class="m-chip">平台突破</span><span class="m-chip">上升三角形</span><span class="m-chip">W底</span><span class="m-chip">回踩均线</span>
+        <span class="m-chip m-avoid">M头 · 避开</span><span class="m-chip">涨停接力</span><span class="m-chip">龙头首阴低吸</span><span class="m-chip">资金流异动</span>
+      </div>
+      <ul>
+        <li>牌上写几只触发、今日新触发几只；<b>点牌</b>进该战法详情：推荐票表 + 模拟情况。</li>
+        <li>点标题旁「战法持仓 ›」看各种战法持仓一览。</li>
+        <li>M头是避开形态，不建仓；W底唯一触发若净利负也只观察。</li>
+      </ul>
+    </section>
+
+    <section class="m-card m-teal" id="manual-s4">
+      <h2><span class="m-num">4</span>连续性台账 5 位专家</h2>
+      <div class="m-chips"><span class="m-chip">数据专家</span><span class="m-chip">情绪专家</span><span class="m-chip">技术专家</span><span class="m-chip">板块专家</span><span class="m-chip">红队专家</span></div>
+      <ul>
+        <li>牌面是各自分析。<b>鼠标指向哪块牌</b>，牌下方就显示哪位专家的模拟情况；<b>点牌固定</b>，方便慢慢看。</li>
+        <li>模拟情况四页签：资金股票 / 当日成交 / 历史成交 / 资金明细，点页签只换当前这一块。</li>
+        <li>上半推荐票是浅青色，下半模拟情况是浅紫蓝色，一眼分清。</li>
+      </ul>
+    </section>
+
+    <section class="m-card m-pink" id="manual-s5">
+      <h2><span class="m-num">5</span>详情页最上面两排</h2>
+      <ul>
+        <li>大颗青蓝长胶囊「← 返回首页」：回首页。</li>
+        <li>下面 <b>17 个小牌牌</b>（5 专家 + 12 战法）只写名字：点谁直接换到谁的详情，不用回首页再找。</li>
+        <li>当前所在页的牌会高亮；板块详情页上面也有这 17 个。</li>
+        <li>详情页顺序：<b>分析 → 推荐票表 → 模拟情况</b>。</li>
+      </ul>
+    </section>
+
+    <section class="m-card m-yellow" id="manual-s6">
+      <h2><span class="m-num">6</span>股票名、颜色和标志</h2>
+      <table>
+        <tr><th>样子</th><th>意思</th></tr>
+        <tr><td><span class="m-redname">红色名称代码</span> + 浅绿行</td><td>已经买入 / 持有，全站都红。</td></tr>
+        <tr><td><span class="m-bluename">蓝色名称代码</span> + 浅蓝行</td><td>推荐观察，还没买。</td></tr>
+        <tr><td><span class="m-newtag">新</span></td><td>今日新触发，名称代码也会琥珀色提醒。</td></tr>
+        <tr><td><span class="m-warn">⚠</span></td><td>净利负警告：最新净利润为负，降权观察，买要格外谨慎。</td></tr>
+        <tr><td>共专家列「技·红」</td><td>其他哪几个专家 / 战法也买了这只；首字简称，停住看全称。</td></tr>
+        <tr><td>所属概念板块列</td><td>显示主概念；停住可看前几个所属概念。</td></tr>
+      </table>
+      <div class="m-hl"><b>点任意股票名称 / 代码</b> → 进这只票自己的四联 K 线图：日线、60分、30分、15分，黑底通达信风，买点 / 失效标注在图上。</div>
+    </section>
+
+    <section class="m-card m-amber" id="manual-s7">
+      <h2><span class="m-num">7</span>表格怎么点、怎么排</h2>
+      <ul>
+        <li>表头带 <b>↕</b> 的列都能点排序：点一次升序 ↑，再点一次降序 ↓。</li>
+        <li>推荐票表列：推荐股票 / 共专家 / 标志 / 所属概念板块 / 距触发 / 距五日线 / 3日成交金额 / 三日换手 / 10日涨幅 / 推荐理由。</li>
+        <li>数字全部居中；距触发越小越接近买点，距五日线为负就是在线下，要小心。</li>
+        <li>复盘打分、概念板块排名只露 5 排，<b>在表里面上下滑</b>看其余，表头不动。</li>
+        <li><b>共同购买 · 人气认同</b>在复盘打分上面：17 个账户里持有这只票的越多，排名越靠前，说明越认同、人气越高。</li>
+      </ul>
+    </section>
+
+    <section class="m-card m-blue" id="manual-s8">
+      <h2><span class="m-num">8</span>小牌牌悬停说明</h2>
+      <p style="margin:0">鼠标停在小牌牌上，会弹出<b>液态玻璃大字说明</b>。下面这几个就能试，停住或点一下看：</p>
+      <div class="m-demo">
+        <span class="m-tip" tabindex="0" data-tip="⚠ 净利负警告：最新净利润为负，降权观察，买要格外谨慎">⚠</span>
+        <span class="m-tip" tabindex="0" data-tip="新：今日新触发，名称代码也会琥珀色提醒"><span class="m-newtag">新</span></span>
+        <span class="m-tip" tabindex="0" data-tip="共专家：其他哪几个专家 / 战法也买了这只，停住看全称">技·红</span>
+        <span class="m-tip" tabindex="0" data-tip="模拟盘：按规则自动记账 / 下单的模拟账户">模拟盘</span>
+        <span class="m-tip" tabindex="0" data-tip="风险总闸：先看今天仓位上限和依据，再决定买不买">🚦 风险总闸</span>
+      </div>
+      <ul>
+        <li>看不懂的标志先停一下，别猜。</li>
+        <li>手机上没有鼠标悬停时，点牌进详情看分析；标志含义记本说明书第⑥节。</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="m-bottom">
+    <section class="m-card m-green" id="manual-time">
+      <h2>🕐 每天几点更新</h2>
+      <table>
+        <tr><th>时间</th><th>更新什么</th></tr>
+        <tr><td>8:00</td><td>后台扫描，更新购买参考并推网站，不打扰。</td></tr>
+        <tr><td>9:45 / 13:30</td><td>买点附近扫描；13:30 有新票才通知。</td></tr>
+        <tr><td>14:30</td><td>尾盘触发扫描，通知你，方便尾盘参考。</td></tr>
+        <tr><td>15:10</td><td>模拟盘报告发聊天里。</td></tr>
+        <tr><td>16:00</td><td>收盘总结整页更新推网站，K 线图重画。</td></tr>
+      </table>
+    </section>
+
+    <section class="m-card m-red" id="manual-redline">
+      <h2>🚨 红线和常见问题</h2>
+      <div class="m-flow">
+        <span class="m-step">先看风险总闸</span><span class="m-arr">→</span>
+        <span class="m-step">点板块 / 战法牌</span><span class="m-arr">→</span>
+        <span class="m-step">看距触发和失效</span><span class="m-arr">→</span>
+        <span class="m-step">点股票名看四联 K 线</span><span class="m-arr">→</span>
+        <span class="m-step">实盘自己确认下单</span>
+      </div>
+      <ul style="margin-top:8px">
+        <li>看板是参考和模拟账本，<b>实盘不自动下单</b>，八戒确认后自己下；模拟盘按规则自动记账 / 下单。</li>
+        <li>页面还是旧版：多半是浏览器缓存，按 <b>Ctrl+F5</b> 强制刷新。</li>
+        <li>数据口径看每节小字：盘中扫描价、收盘价、待记账、未取到都会如实标注，不编造。</li>
+        <li>选股口径：3日成交额沪深≥9亿 / 北证≥0.9亿、三日换手≥15%、10日涨幅≥10%、近4周有涨停、当日涨幅 -3% 到 +5% 不追高。</li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="m-usage">一句话用法：<b>顶部定仓位 → 板块 / 战法牌找票 → 共专家和共同购买看人气 → 点股票名看 K 线 → 距触发近、站稳五日线、没 ⚠ 再考虑。</b></div>
+
+<div style="margin-top:14px"><button class="back-btn" onclick="location.hash='';window.scrollTo(0,0)">← 返回首页</button></div>
 </section>
 <section class="detail-sec" id="stock-chart" style="background:#EEF4FF">
 <button class="back-btn" onclick="location.hash='';window.scrollTo(0,0)">← 返回首页</button>
@@ -1903,3 +2102,10 @@ table td.concept-col{text-align:center!important;white-space:nowrap!important;ov
  add(document.querySelector('#pat-holdings .ph-table'),1,2,11,{7:11});
 })();
 </script>
+
+<style>/* kline-align-20270101 八戒:悠然天下"K线图也超过了 对齐我的网站就行了"——个股四联K线详情页锁死与网站正文(.wrap三分之二居中)同宽,图表不得撑出正文两边;900px以下随网站规则正文100%。内容/图表样式不动,勿删 */
+#stock-chart{width:100%!important;max-width:100%!important;box-sizing:border-box!important;margin-left:0!important;margin-right:0!important;overflow:hidden}
+#stock-charts,#stock-charts .chartcard{width:100%;max-width:100%;box-sizing:border-box}
+#stock-charts svg{display:block;width:100%;max-width:100%;height:auto}
+@media(max-width:900px){#stock-chart{width:100%!important;max-width:100%!important}}
+</style>
