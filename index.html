@@ -680,7 +680,7 @@ body{padding:10px}
 <div class="card top home-view" id="close-summary">
 <h1 class="neon">八戒·股票·人工智能自动化执行中心</h1>
 <a class="manual-btn" href="#site-manual">📖 网站使用说明 ›</a>
-<div class="sub">最后更新：2026-12-31 收盘重打分 · 强势候选5板块/选股/红队回避/概念排名为12-31收盘数据 · 数据源：同花顺主源、东财dataapi板块资金、新浪全量广度、腾讯/新浪K线 · 黄白线未取到如实标注</div>
+<!-- 2027-01-01 八戒:悠然天下"不要这些字了 上面对齐"——首页顶部"最后更新/数据源"一行已删除,勿加回;说明按钮与标题顶边对齐(top:12px=卡片上内边距)。 -->
 <div class="status">
 <a class="pill risk" href="#risk-gate">🚦 风险总闸 <b>黄灯</b> · 仓位上限<b>五成</b> ›</a>
 <a class="pill done" href="#close-summary">🌇 收盘总结 16:00 · 已出 ›</a>
@@ -1024,11 +1024,13 @@ body{padding:10px}
 
 <style>/* manual-button-20270101 八戒:悠然天下"这个位置做个按钮 写上 网站使用说明 点击进去就是你这个说明看板"——首页顶部卡右上角液态玻璃按钮,点击进站内说明看板详情页(#site-manual),与网站正文同宽,带返回首页。勿删按钮/说明页。 */
 #close-summary{position:relative}
-#close-summary>.sub{padding-right:0}/* 2027-01-01 八戒:按钮上移后下面文字恢复满宽,不再挤两排 */
-#close-summary h1.neon{padding-right:176px}
-.manual-btn{position:absolute;top:5px;right:12px;z-index:6;display:inline-flex;align-items:center;gap:4px;padding:7px 18px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:900;letter-spacing:.5px;color:#1E3A8A;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(147,197,253,.72) 55%,rgba(96,165,250,.78));border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 2px 3px #fff,inset 0 -5px 10px rgba(37,99,235,.28),0 5px 14px rgba(37,99,235,.35);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);transition:transform .15s,filter .15s}
+/* 2027-01-01 八戒:顶部"最后更新"一行已删,勿加回 */
+/* 2027-01-01 八戒:悠然天下"这几个字居中啊"——标题真居中,勿加padding-right:176px把字挤偏左;说明按钮绝对定位右上角不占标题位 */
+#close-summary h1.neon{padding:0;text-align:center}
+@media(max-width:1400px){#close-summary h1.neon{font-size:26px}}/* 窄屏防说明按钮贴标题末字,仍居中 */
+.manual-btn{position:absolute;top:12px;/* 与标题顶边对齐 */right:12px;z-index:6;display:inline-flex;align-items:center;gap:4px;padding:7px 18px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:900;letter-spacing:.5px;color:#1E3A8A;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(147,197,253,.72) 55%,rgba(96,165,250,.78));border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 2px 3px #fff,inset 0 -5px 10px rgba(37,99,235,.28),0 5px 14px rgba(37,99,235,.35);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);transition:transform .15s,filter .15s}
 .manual-btn:hover{filter:brightness(1.06);transform:translateY(-1px);color:#1E3A8A}
-@media(max-width:760px){#close-summary>.sub{padding-right:0}.manual-btn{position:static;display:flex;width:max-content;margin:7px 0 2px auto;font-size:14px;padding:8px 15px}}
+@media(max-width:760px){.manual-btn{position:static;display:flex;width:max-content;margin:7px 0 2px auto;font-size:14px;padding:8px 15px}}
 #site-manual{background:linear-gradient(180deg,#DBEAFE 0,#E0E7FF 34%,#FEF3C7 72%,#DCFCE7 100%);padding:14px}
 #site-manual .m-title{margin:4px 0 8px;text-align:center;font-size:clamp(24px,4.6vw,40px);line-height:1.2;letter-spacing:.02em;background:linear-gradient(90deg,#1D4ED8,#7C3AED 38%,#DB2777 68%,#D97706);-webkit-background-clip:text;background-clip:text;color:transparent}
 #site-manual .m-conclusion{background:linear-gradient(90deg,#1E40AF,#6D28D9);color:#fff;border-radius:14px;padding:11px 14px;text-align:center;box-shadow:0 4px 14px rgba(30,64,175,.28)}
