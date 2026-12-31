@@ -1024,9 +1024,9 @@ body{padding:10px}
 
 <style>/* manual-button-20270101 八戒:悠然天下"这个位置做个按钮 写上 网站使用说明 点击进去就是你这个说明看板"——首页顶部卡右上角液态玻璃按钮,点击进站内说明看板详情页(#site-manual),与网站正文同宽,带返回首页。勿删按钮/说明页。 */
 #close-summary{position:relative}
-#close-summary>.sub{padding-right:176px}
+#close-summary>.sub{padding-right:0}/* 2027-01-01 八戒:按钮上移后下面文字恢复满宽,不再挤两排 */
 #close-summary h1.neon{padding-right:176px}
-.manual-btn{position:absolute;top:12px;right:14px;z-index:6;display:inline-flex;align-items:center;gap:4px;padding:9px 18px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:900;letter-spacing:.5px;color:#1E3A8A;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(147,197,253,.72) 55%,rgba(96,165,250,.78));border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 2px 3px #fff,inset 0 -5px 10px rgba(37,99,235,.28),0 5px 14px rgba(37,99,235,.35);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);transition:transform .15s,filter .15s}
+.manual-btn{position:absolute;top:5px;right:12px;z-index:6;display:inline-flex;align-items:center;gap:4px;padding:7px 18px;border-radius:999px;text-decoration:none;font-size:15px;font-weight:900;letter-spacing:.5px;color:#1E3A8A;background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(147,197,253,.72) 55%,rgba(96,165,250,.78));border:1.5px solid rgba(255,255,255,.95);box-shadow:inset 0 2px 3px #fff,inset 0 -5px 10px rgba(37,99,235,.28),0 5px 14px rgba(37,99,235,.35);backdrop-filter:blur(6px) saturate(1.5);-webkit-backdrop-filter:blur(6px) saturate(1.5);transition:transform .15s,filter .15s}
 .manual-btn:hover{filter:brightness(1.06);transform:translateY(-1px);color:#1E3A8A}
 @media(max-width:760px){#close-summary>.sub{padding-right:0}.manual-btn{position:static;display:flex;width:max-content;margin:7px 0 2px auto;font-size:14px;padding:8px 15px}}
 #site-manual{background:linear-gradient(180deg,#DBEAFE 0,#E0E7FF 34%,#FEF3C7 72%,#DCFCE7 100%);padding:14px}
