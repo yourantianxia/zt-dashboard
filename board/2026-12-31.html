@@ -727,7 +727,7 @@ body{padding:10px}
 </div>
 <div class="sub" style="margin-top:8px">板块分数（12-31收盘重打分）：软件开发/网络安全87、铜/工业金属77、通信64、汽车零部件63、小金属/钨钼稀土63。专家评分表仍为12-29结论、12-30收盘终评（数据82、板块55、技术78、情绪80、红队85），12-31专家结论待下一交易日终评后更新；样本不足不淘汰。图形战法模拟仓12-31建仓20笔，收盘盯市浮盈+3,517。</div>
 </div>
-<style>/* common-holdings-20261231 八戒:复盘打分上面增加共同购买板块,按17个(5专家+12战法)现持仓统计,持有账户越多越靠前=都认同人气高;只算现持有>=2只,已清仓/观察未买不算。勿改成只统计5专家。 */
+<style>/* common-holdings-20261231 八戒:复盘打分上面增加共同购买板块,按5专家+12战法现持仓统计,持有账户越多越靠前=都认同人气高;只算现持有>=2只,已清仓/观察未买不算。勿改成只统计5专家。2027-01-01悠然天下定:持有账户旁增加共同推荐列,数字=该票在5专家+12战法推荐票表中出现次数(不论买没买),两列都只写数字、不写分母。2027-01-01悠然天下定:人气名次按共同推荐降序排,同数按持有账户降序;人气热度条/火焰随共同推荐,不随持有账户。 */
 #common-holdings{background:linear-gradient(135deg,#FFF7ED,#FFF1F2 58%,#EEF2FF);border-color:#FDBA74}
 #common-holdings h2{color:#9A3412}
 .common-table{width:100%!important;min-width:0!important;box-sizing:border-box;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.45;background:rgba(255,255,255,.72);border-radius:10px;overflow:hidden}
@@ -736,29 +736,31 @@ body{padding:10px}
 .common-table td.common-stock{text-align:left}
 .common-table .common-stock a{color:#D92D20;font-weight:800;text-decoration:none;border-bottom:1px dotted #D97706;white-space:nowrap}
 .common-table .common-stock a:hover{color:#B91C1C;background:#FFF6E0}
-.common-table tr.heat4 td{background:#FFE4E6}
+.common-table tr.heat5 td,.common-table tr.heat4 td{background:#FFE4E6}
 .common-table tr.heat3 td{background:#FFEDD5}
 .common-table tr.heat2 td{background:#FEF9C3}
 .common-rank{font-weight:900;color:#9A3412}
 .common-count{font-size:16px;font-weight:900;color:#C2410C}
-.common-bar{display:inline-block;width:42px;height:9px;border-radius:999px;background:#FED7AA;vertical-align:middle;overflow:hidden;margin-right:5px}
+.common-rec-count{font-size:16px;font-weight:900;color:#7C3AED}
+.common-bar{display:inline-block;width:26px;height:9px;border-radius:999px;background:#FED7AA;vertical-align:middle;overflow:hidden;margin-right:3px}
+#common-holdings td:nth-child(6){padding-left:2px;padding-right:2px;font-size:12px}
 .common-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#F59E0B,#DC2626)}
 .common-note{font-size:12px;color:#7C2D12;margin-top:7px;line-height:1.6}
 #common-holdings .owner-tag{margin-left:0;font-size:11px}
 </style>
 <div class="card home-view" id="common-holdings">
-<h2>👥 共同购买 · 人气认同 <span class="sub">17个共同统计（5专家+12战法）· 只看现持有、2个以上共同买入才上榜 · 持有账户越多排名越靠前，说明大家越认同、人气越高 · 已清仓和观察未买不算</span></h2>
-<table class="common-table"><colgroup><col style="width:7%"><col style="width:17%"><col style="width:10%"><col style="width:17%"><col style="width:13%"><col style="width:17%"><col style="width:19%"></colgroup>
-<thead><tr><th>人气名次</th><th>共同购买股票</th><th>持有账户</th><th>人气热度</th><th>专家 / 战法</th><th>谁持有（首字）</th><th>认同说明</th></tr></thead>
+<h2>👥 共同购买 · 人气认同 <span class="sub">5专家+12战法共同统计 · 只看现持有、2个以上共同买入才上榜 · 人气按共同推荐降序排（同数看持有账户）· 持有账户是真买了几个，共同推荐是推荐票表里出现几次（不论买没买）· 已清仓和观察未买不算持有</span></h2>
+<table class="common-table"><colgroup><col style="width:6%"><col style="width:15%"><col style="width:8%"><col style="width:8%"><col style="width:15%"><col style="width:11%"><col style="width:13%"><col style="width:14%"></colgroup>
+<thead><tr><th>人气名次</th><th>共同购买股票</th><th>持有账户</th><th>共同推荐</th><th>人气热度</th><th>专家 / 战法</th><th>谁持有（首字）</th><th>认同说明</th></tr></thead>
 <tbody>
-<tr class="heat4"><td class="common-rank">1</td><td class="common-stock"><a href="#stock-002255">海陆重工 002255</a></td><td><span class="common-count">4</span> / 17</td><td><span class="common-bar"><i style="width:100%"></i></span>🔥🔥🔥🔥</td><td>2专家 · 2战法</td><td><span class="owner-tag">情·红·N·平</span></td><td>专家战法都认同</td></tr>
-<tr class="heat3"><td class="common-rank">2</td><td class="common-stock"><a href="#stock-001339">智微智能 001339</a></td><td><span class="common-count">3</span> / 17</td><td><span class="common-bar"><i style="width:75%"></i></span>🔥🔥🔥</td><td>3专家 · 0战法</td><td><span class="owner-tag">数·技·红</span></td><td>三专家共同持有</td></tr>
-<tr class="heat3"><td class="common-rank">3</td><td class="common-stock"><a href="#stock-003043">华亚智能 003043</a></td><td><span class="common-count">3</span> / 17</td><td><span class="common-bar"><i style="width:75%"></i></span>🔥🔥🔥</td><td>0专家 · 3战法</td><td><span class="owner-tag">共·平·上</span></td><td>三战法认同</td></tr>
-<tr class="heat2"><td class="common-rank">4</td><td class="common-stock"><a href="#stock-002645">华宏科技 002645</a></td><td><span class="common-count">2</span> / 17</td><td><span class="common-bar"><i style="width:50%"></i></span>🔥🔥</td><td>2专家 · 0战法</td><td><span class="owner-tag">数·技</span></td><td>破止损先处理</td></tr>
-<tr class="heat2"><td class="common-rank">5</td><td class="common-stock"><a href="#stock-002520">日发精机 002520</a></td><td><span class="common-count">2</span> / 17</td><td><span class="common-bar"><i style="width:50%"></i></span>🔥🔥</td><td>0专家 · 2战法</td><td><span class="owner-tag">共·回</span></td><td>两战法认同</td></tr>
-<tr class="heat2"><td class="common-rank">6</td><td class="common-stock"><a href="#stock-002584">西陇科学 002584</a></td><td><span class="common-count">2</span> / 17</td><td><span class="common-bar"><i style="width:50%"></i></span>🔥🔥</td><td>0专家 · 2战法</td><td><span class="owner-tag">N·首</span></td><td>两战法认同</td></tr>
+<tr class="heat5"><td class="common-rank">1</td><td class="common-stock"><a href="#stock-002255">海陆重工 002255</a></td><td><span class="common-count">4</span></td><td><span class="common-rec-count">5</span></td><td><span class="common-bar"><i style="width:100%"></i></span></i></span>🔥🔥🔥🔥🔥</td><td>2专家 · 2战法</td><td><span class="owner-tag">情·红·N·平</span></td><td>专家战法都认同</td></tr>
+<tr class="heat5"><td class="common-rank">2</td><td class="common-stock"><a href="#stock-003043">华亚智能 003043</a></td><td><span class="common-count">3</span></td><td><span class="common-rec-count">5</span></td><td><span class="common-bar"><i style="width:100%"></i></span></i></span>🔥🔥🔥🔥🔥</td><td>0专家 · 3战法</td><td><span class="owner-tag">共·平·上</span></td><td>三战法认同</td></tr>
+<tr class="heat5"><td class="common-rank">3</td><td class="common-stock"><a href="#stock-002520">日发精机 002520</a></td><td><span class="common-count">2</span></td><td><span class="common-rec-count">5</span></td><td><span class="common-bar"><i style="width:100%"></i></span></i></span>🔥🔥🔥🔥🔥</td><td>0专家 · 2战法</td><td><span class="owner-tag">共·回</span></td><td>两战法认同</td></tr>
+<tr class="heat3"><td class="common-rank">4</td><td class="common-stock"><a href="#stock-002584">西陇科学 002584</a></td><td><span class="common-count">2</span></td><td><span class="common-rec-count">3</span></td><td><span class="common-bar"><i style="width:60%"></i></span></i></span>🔥🔥🔥</td><td>0专家 · 2战法</td><td><span class="owner-tag">N·首</span></td><td>两战法认同</td></tr>
+<tr class="heat2"><td class="common-rank">5</td><td class="common-stock"><a href="#stock-001339">智微智能 001339</a></td><td><span class="common-count">3</span></td><td><span class="common-rec-count">2</span></td><td><span class="common-bar"><i style="width:40%"></i></span></i></span>🔥🔥</td><td>3专家 · 0战法</td><td><span class="owner-tag">数·技·红</span></td><td>三专家共同持有</td></tr>
+<tr class="heat2"><td class="common-rank">6</td><td class="common-stock"><a href="#stock-002645">华宏科技 002645</a></td><td><span class="common-count">2</span></td><td><span class="common-rec-count">2</span></td><td><span class="common-bar"><i style="width:40%"></i></span></i></span>🔥🔥</td><td>2专家 · 0战法</td><td><span class="owner-tag">数·技</span></td><td>破止损先处理</td></tr>
 </tbody></table>
-<div class="common-note">口径：12-31收盘后17个模拟账户现持仓去重统计，共25只已买票，其中6只被2个以上账户共同持有；同数时专家持有多者靠前。首字悬停看全称，股票名称代码点进去看本股四联K线图。人气高只代表认同度高，不等于追高买入，仍看买点、五日线和风险总闸。</div>
+<div class="common-note">口径：12-31收盘后5专家+12战法模拟账户现持仓去重统计，共25只已买票，其中6只被2个以上账户共同持有；共同推荐按5专家+12战法推荐票表逐张计数，不论实际买没买；人气名次按共同推荐降序，同数按持有账户降序。首字悬停看全称，股票名称代码点进去看本股四联K线图。人气高只代表认同度高，不等于追高买入，仍看买点、五日线和风险总闸。</div>
 </div>
 <div class="card home-view" id="review-score">
 <h2>🏅 复盘打分 <span class="sub">5专家+12战法共17个一起打分排序（5专家分为12-29结论、12-30收盘终评，12-31结论待评；战法浮盈为12-31收盘盯市）· 只显示5排、表内滑动看其余 · 评分标准：准确40+证据25+清晰15+独立10+风险10=100，另看胜率/盈亏比/最大回撤/交易次数 · 至少评5次再谈淘汰，编造数据/漏重大风险直接红牌</span></h2>
@@ -1165,7 +1167,7 @@ body{padding:10px}
         <li>推荐票表列：推荐股票 / 共专家 / 标志 / 所属概念板块 / 距触发 / 距五日线 / 3日成交金额 / 三日换手 / 10日涨幅 / 推荐理由。</li>
         <li>数字全部居中；距触发越小越接近买点，距五日线为负就是在线下，要小心。</li>
         <li>复盘打分、概念板块排名只露 5 排，<b>在表里面上下滑</b>看其余，表头不动。</li>
-        <li><b>共同购买 · 人气认同</b>在复盘打分上面：17 个账户里持有这只票的越多，排名越靠前，说明越认同、人气越高。</li>
+        <li><b>共同购买 · 人气认同</b>在复盘打分上面：共同推荐的越多，排名越靠前（同数看持有账户），说明越认同、人气越高；持有账户是真买了几个，共同推荐是推荐票表里出现几次。</li>
       </ul>
     </section>
 
@@ -2099,7 +2101,7 @@ table td.concept-col{text-align:center!important;white-space:nowrap!important;ov
  /* 盘中触发:股票后 */
  add(document.getElementById('intraday-trigger-table'),2,3,11,{7:6,8:5});
  /* 共同购买:共同购买股票后 */
- add(document.querySelector('#common-holdings .common-table'),1,2,11,{4:4,6:3,7:4});
+ add(document.querySelector('#common-holdings .common-table'),1,2,10,{});
  /* 战法持仓看板:持仓股票后 */
  add(document.querySelector('#pat-holdings .ph-table'),1,2,11,{7:11});
 })();
