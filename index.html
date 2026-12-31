@@ -1810,3 +1810,96 @@ function patSortCol(th,idx){
  sec.addEventListener('focusout',function(e){if(!sec.contains(e.relatedTarget))restore();});
 })();
 </script>
+
+<style>/* concept-col-20261231 八戒:类似栏目(17推荐票/5板块候选/购买参考/盘中触发/共同购买/战法持仓)都加所属概念板块列;主概念=东财所属板块剔融资融券/指数/地域等杂项后首个概念,悬停看更多概念;勿删勿改回无概念列 */
+table th.concept-col{cursor:pointer;white-space:nowrap;padding-left:2px!important;padding-right:2px!important}
+table td.concept-col{text-align:center!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;color:#6D28D9;font-weight:700;font-size:11px!important;padding-left:2px!important;padding-right:2px!important;cursor:help}
+.expert-rec th.concept-col{font-size:11px!important}
+</style>
+<script>/* concept-col-20261231:所属概念板块列注入(排在共专家/标志列之后,排序下标动态取,板块/战法持仓表data-k同步后移) */
+(function(){
+ var MAP={"000063": ["芯片概念", "芯片概念、边缘计算、超清视频、工业互联网、人工智能、量子科技"], "000338": ["氢能源", "氢能源、智能驾驶、燃料电池概念、节能环保、交运设备、一带一路"], "000700": ["特斯拉概念", "特斯拉概念、小米概念、机器人概念、小米汽车、人形机器人、华为汽车"], "000737": ["稀缺资源", "稀缺资源、新材料、黄金概念、小金属概念、PCB、金属回收"], "000795": ["新材料", "新材料、稀土永磁、小金属概念、新能源车、机器人概念、机器人执行器"], "000938": ["WiFi", "WiFi、IPv6、芯片概念、区块链、车联网(车路云)、5G概念"], "001339": ["机器视觉", "机器视觉、华为昇腾、鸿蒙概念、车联网(车路云)、机器人概念、工业互联网"], "002048": ["特斯拉概念", "特斯拉概念、机器人概念、小米汽车、PEEK材料概念、汽车电子、物理AI"], "002232": ["数字孪生", "数字孪生、华为概念、百度概念、工业互联网、智能驾驶、虚拟现实"], "002235": ["大数据", "大数据、彩票概念、区块链、知识产权、数字经济、Web3.0"], "002255": ["煤化工概念", "煤化工概念、节能环保、核能核电、光伏概念、充电桩、氢能源"], "002292": ["盲盒经济", "盲盒经济、网红经济、元宇宙概念、人工智能、虚拟现实、电商概念"], "002338": ["军工", "军工、医疗器械概念、虚拟现实、芯片概念、商业航天、工业母机"], "002378": ["稀缺资源", "稀缺资源、小金属概念、金属铜"], "002396": ["车联网(车路云)", "车联网(车路云)、WiFi、IPv6、数字货币、华为概念、物联网"], "002460": ["固态电池", "固态电池、新能源车、无线耳机、小金属概念、特斯拉概念、锂电池概念"], "002472": ["铁路基建", "铁路基建、特斯拉概念、新能源车、减速器、机器人执行器、高端装备"], "002520": ["航天航空", "航天航空、通用航空、一带一路、大飞机、工业母机、机器人概念"], "002584": ["化工原料", "化工原料、锂电池概念、食品安全、互联网金融、婴童概念、电商概念"], "002645": ["节能环保", "节能环保、稀土永磁、一带一路、人工智能、垃圾分类、高端装备"], "002709": ["有机硅概念", "有机硅概念、新能源车、氢能源、固态电池、氟化工概念、特斯拉概念"], "002882": ["锂电池概念", "锂电池概念、充电桩、无人机、固态电池、电网概念、电池技术"], "003043": ["智能电网", "智能电网、铁路基建、医疗器械概念、充电桩、光刻机、半导体概念"], "300017": ["人工智能", "人工智能、一带一路、电商概念、在线教育、网络安全、华为概念"], "300465": ["云计算", "云计算、大数据、互联网金融、国产软件、量子科技、区块链"], "300546": ["安防概念", "安防概念、量子科技、人工智能、数字孪生、数字货币、智慧政务"], "300579": ["华为概念", "华为概念、知识产权、区块链、量子科技、数字货币、阿里概念"], "300606": ["高端装备", "高端装备、荣耀概念、柔性屏(折叠屏)、工业母机、新材料"], "300674": ["华为昇腾", "华为昇腾、化债(AMC)概念、鸿蒙概念、蚂蚁金服概念、数据中心、数字货币"], "300921": ["云计算", "云计算、网络安全、5G概念、边缘计算、VPN、数据中心"], "300963": ["油气资源", "油气资源、超超临界发电、中俄贸易概念、医疗器械概念、3D打印、页岩气"], "300996": ["国产软件", "国产软件、虚拟现实、人工智能、增强现实、AI智能体、区块链"], "301047": ["创新医疗服务", "创新医疗服务、病原体防治、合成生物、CRO"], "301080": ["CAR-T细胞疗法", "CAR-T细胞疗法、创新药、病原体防治、AI制药（医疗）"], "301119": ["机器人概念", "机器人概念、新能源车"], "301141": ["机器人概念", "机器人概念、稀土永磁"], "301153": ["移动支付", "移动支付、互联网金融、人工智能、区块链、华为概念、数字货币"], "301160": ["人形机器人", "人形机器人、机器人概念、新能源车"], "301190": ["染料", "染料、病原体防治、幽门螺杆菌概念"], "301292": ["锂电池概念", "锂电池概念、特斯拉概念、新能源车、固态电池、化妆品概念、电池技术"], "301368": ["机器人概念", "机器人概念、减速器、机器人执行器、农机、人形机器人"], "301398": ["特斯拉概念", "特斯拉概念、智能驾驶、减速器、低空经济、人形机器人、汽车一体化压铸"], "301560": ["特斯拉概念", "特斯拉概念、新能源车、数据中心、液冷服务器、汽车热管理"], "600135": ["锂电池概念", "锂电池概念、光伏概念、医疗器械概念、电池技术、京津冀"], "600152": ["锂电池概念", "锂电池概念、华为汽车、钠离子电池、储能概念、两轮车"], "600259": ["稀缺资源", "稀缺资源、新材料、稀土永磁、小金属概念、金属铜"], "600362": ["稀缺资源", "稀缺资源、新材料、黄金概念、锂电池概念、小金属概念、PCB"], "600366": ["新材料", "新材料、稀土永磁、苹果概念、小金属概念、无线耳机、新能源车"], "600392": ["稀土永磁", "稀土永磁、苹果概念、小金属概念"], "600444": ["节能环保", "节能环保、锂电池概念、核能核电、稀土永磁、海洋经济、氢能源"], "600489": ["稀缺资源", "稀缺资源、黄金概念、化债(AMC)概念、金属回收、金属铜"], "600571": ["互联网服务", "互联网服务、移动支付、大数据、互联网金融、国产软件、人工智能"], "600654": ["智慧城市", "智慧城市、网络安全、安防概念、国产软件、人工智能、华为概念"], "600809": ["酿酒概念", "酿酒概念、白酒、味蕾经济"], "600850": ["车联网(车路云)", "车联网(车路云)、边缘计算、华为概念、工业互联网、大飞机、人工智能"], "600868": ["小金属概念", "小金属概念、氢能源、绿色电力、职业教育"], "601168": ["新材料", "新材料、黄金概念、小金属概念、稀缺资源、钒电池、电池技术"], "601360": ["区块链", "区块链、AI智能体、人工智能、国产软件、网络安全、智能穿戴"], "601958": ["军工", "军工、稀缺资源、小金属概念、OLED"], "603019": ["百度概念", "百度概念、区块链、人工智能、一带一路、安防概念、网络安全"], "603026": ["锂电池概念", "锂电池概念、特斯拉概念、氟化工概念、新能源车、固态电池、环氧丙烷"], "603106": ["安防概念", "安防概念、国产软件、一带一路、人工智能、数据安全、数字经济"], "603138": ["云计算", "云计算、大数据、华为概念、数据中心、东数西算、信创"], "603565": ["冷链物流", "冷链物流"], "603696": ["味蕾经济", "味蕾经济、调味品概念"], "603809": ["军工", "军工、铁路基建、大飞机、新能源车、机器人概念、减速器"], "603906": ["节能环保", "节能环保、锂电池概念、氢能源、尾气治理、固态电池、储能概念"], "603969": ["核能核电", "核能核电、铁路基建、风能、水利建设、一带一路、地下管网"], "603993": ["稀缺资源", "稀缺资源、黄金概念、小金属概念、金属钴、金属铜、磷化工"], "688080": ["物联网", "物联网、智能电网、智能驾驶、AI智能体、工业互联网、边缘计算"], "920071": ["商业航天", "商业航天、大飞机、小金属概念、核能核电、军工"]};
+ var tip=document.getElementById('big-tip');
+ function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+ function bindTip(el,title,body){
+  el.addEventListener('mouseenter',function(e){
+   if(!tip)return;
+   tip.innerHTML='<span class="bt-title">'+esc(title)+'</span>'+esc(body);
+   tip.classList.add('on');
+   var pad=14,w=tip.offsetWidth,h=tip.offsetHeight,left=e.clientX+18,top=e.clientY+20;
+   if(left+w>window.innerWidth-pad)left=e.clientX-w-18;
+   if(top+h>window.innerHeight-pad)top=e.clientY-h-18;
+   tip.style.left=Math.max(pad,left)+'px';tip.style.top=Math.max(pad,top)+'px';
+  });
+  el.addEventListener('mouseleave',function(){if(tip)tip.classList.remove('on');});
+ }
+ function add(table,stockIdx,at,width,shrink){
+  if(!table)return;
+  var head=table.querySelector('thead tr')||table.querySelector('tr');
+  if(!head||Array.prototype.some.call(head.cells,function(c){return c.textContent.indexOf('所属概念')===0;}))return;
+  var cg=table.querySelector('colgroup');
+  if(cg&&cg.children.length){
+   var col=document.createElement('col');col.className='concept-col';col.style.width=width+'%';
+   cg.insertBefore(col,cg.children[at]||null);
+   if(shrink)Object.keys(shrink).forEach(function(i){
+    var c=cg.children[+i];if(!c)return;
+    var w=parseFloat((c.style&&c.style.width)||'');if(w)c.style.width=(w-shrink[i])+'%';
+   });
+  }
+  /* 已有data-k排序表头:插入点之后的列号后移一位 */
+  Array.prototype.forEach.call(head.cells,function(c,i){
+   if(i>=at&&c.dataset&&c.dataset.k!==undefined)c.dataset.k=(+c.dataset.k+1);
+  });
+  var th=document.createElement('th');th.className='concept-col';
+  var ref=head.cells[at]||head.cells[at-1];
+  if(ref&&ref.getAttribute('style'))th.setAttribute('style',ref.getAttribute('style'));
+  th.innerHTML='所属概念板块<span class="arr">↕</span>';
+  th.title='点击排序；悬停股票概念看更多所属概念';
+  head.insertBefore(th,head.cells[at]||null);
+  th.addEventListener('click',function(){
+   var idx=Array.prototype.indexOf.call(head.cells,th);
+   var dir=(th.dataset.dir==='asc'&&th.classList.contains('active'))?'desc':'asc';
+   Array.prototype.forEach.call(head.cells,function(h){h.classList.remove('active');h.dataset.dir='';var a=h.querySelector('.arr');if(a)a.textContent='↕';});
+   th.classList.add('active');th.dataset.dir=dir;
+   var arr=th.querySelector('.arr');if(arr)arr.textContent=(dir==='asc'?'↑':'↓');
+   var tbody=table.querySelector('tbody')||table;
+   var rows=Array.prototype.slice.call(tbody.querySelectorAll('tr')).filter(function(r){return r.querySelector('td');});
+   rows.sort(function(a,b){
+    var c=a.cells[idx].textContent.trim().localeCompare(b.cells[idx].textContent.trim(),'zh');
+    return dir==='asc'?c:-c;
+   });
+   rows.forEach(function(r){tbody.appendChild(r);});
+  });
+  table.querySelectorAll('tbody tr').forEach(function(tr){
+   if(!tr.cells.length)return;
+   if(tr.cells[0].colSpan>1){tr.cells[0].colSpan=tr.cells[0].colSpan+1;return;}
+   var td=document.createElement('td');td.className='concept-col';
+   var cell=tr.cells[stockIdx];
+   var m=cell?cell.textContent.match(/(\d{6})/):null;
+   var info=m&&MAP[m[1]];
+   if(info){
+    td.textContent=info[0];
+    td.title=info[1];
+    bindTip(td,'所属概念板块',info[1]);
+   }else{td.textContent='—';td.style.color='#94A3B8';}
+   tr.insertBefore(td,tr.cells[at]||null);
+  });
+ }
+ /* 17个专家/战法推荐票表:标志列后 */
+ document.querySelectorAll('.expert-rec table').forEach(function(t){
+  add(t,0,3,10.5,{0:2.5,1:0.5,2:0.5,4:0.5,5:0.5,6:2.5,7:0.5,8:0.5,9:2.5});
+ });
+ /* 5个板块候选表:候选后,点评列让宽 */
+ document.querySelectorAll('.sector-detail').forEach(function(sec){
+  add(sec.querySelector('.detail-scroll table'),0,1,10,{6:10});
+ });
+ /* 购买参考:股票后 */
+ add(document.querySelector('#buy-ref table'),0,1,12,{0:2,6:10});
+ /* 盘中触发:股票后 */
+ add(document.getElementById('intraday-trigger-table'),2,3,11,{7:6,8:5});
+ /* 共同购买:共同购买股票后 */
+ add(document.querySelector('#common-holdings .common-table'),1,2,11,{4:4,6:3,7:4});
+ /* 战法持仓看板:持仓股票后 */
+ add(document.querySelector('#pat-holdings .ph-table'),1,2,11,{7:11});
+})();
+</script>
