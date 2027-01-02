@@ -675,6 +675,25 @@ body{padding:10px}
 .note.sum-note{font-size:13px;font-weight:700;font-family:inherit;color:#14202f;line-height:1.45;margin-top:6px;font-variant-numeric:tabular-nums}
 .note.sum-note .sum-amt{color:#d92d20;font-weight:700;font-variant-numeric:tabular-nums}
 </style>
+
+<style id="deskreen-palette">
+/* Deskreen 配色：近白→薄荷青绿→淡紫渐变+细点阵，玻璃卡片 */
+body{background:
+ radial-gradient(rgba(15,90,80,.14) 1px,transparent 1.4px) 0 0/26px 26px,
+ linear-gradient(180deg,#fdfefe 0%,#eefaf3 18%,#c9f2e4 42%,#b8ecdd 55%,#d9e6f7 74%,#e6ddf7 90%,#efe4f5 100%) fixed !important;
+ color:#0b3b36 !important;}
+h1,h2,h3,.title{color:#083f39 !important;}
+.big17,.sec,.detail-sec,.card,.panel,.box,.acct-pane,.expert-rec,.pattern-cards>*,.wrap>section{
+ background:rgba(255,255,255,.52) !important;
+ backdrop-filter:blur(10px) saturate(1.15);-webkit-backdrop-filter:blur(10px) saturate(1.15);
+ border-color:rgba(13,110,100,.20) !important;
+ box-shadow:0 8px 28px rgba(13,120,105,.14) !important;}
+table{background:rgba(255,255,255,.45) !important;}
+th{background:rgba(190,240,225,.55) !important;color:#083f39 !important;}
+a{color:#0b6e63;}
+:root{--bg:transparent;--surface:rgba(255,255,255,.55);--surface-2:rgba(255,255,255,.42);
+ --text:#0b3b36;--dim:#3d6b64;--border:rgba(13,110,100,.22);--accent:#0b7a6b;}
+</style>
 </head><body><div class="wrap">
 
 <div class="card top home-view" id="close-summary">
